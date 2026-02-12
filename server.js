@@ -1,0 +1,10 @@
+/* 
+ --server run krna 
+ --database ko connect krna 
+*/
+
+const app = require("./src/app")
+
+app.listen(3000, ()=>{
+    console.log("server is running here")
+})
